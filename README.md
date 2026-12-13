@@ -1,0 +1,1 @@
+# Early-Wildfire-Detection-Using-TinyML-on-ESP32

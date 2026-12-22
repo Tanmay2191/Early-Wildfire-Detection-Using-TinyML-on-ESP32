@@ -5,7 +5,7 @@ convolutional neural network (CNN) looks at the last hour of readings and decide
 The model has about 3.4 k parameters, about 13 KB after int8 quantization, so it can run on the node itself. It
 also runs on the gateway server, which raises the alarm.
 
-This repository holds the server side:
+This repository holds the server side and the model wrappers for the firmware:
 - data cleaning and feature engineering
 - the fire labelling rule
 - model training and evaluation
@@ -72,6 +72,7 @@ All settings, with the reason for each, are in [wildfire/config.py](wildfire/con
 | `generate_synthetic_data.py` | Simulated field deployments with ground truth: fire scenarios (nearby fire, smouldering, grass fire, distant smoke …) and nuisances (trucks, dust storms, fog, stuck sensors …) |
 | `artifacts/` | The deployed model: `wildfire_model.keras`, `scaler.joblib`, `run_info.json`, `wildfire_model.h` |
 | `decision_tree_model.h` | A depth-5 decision tree in C (micromlgen) for the central node |
+| `firmware/` | Firmware helpers: `tflm_wrapper.cpp` runs the CNN with TensorFlow Lite Micro, `dt_wrapper.cpp` wraps the decision tree, `dt_test.c` is a test program for the tree |
 | `sensor_data/` | 21 real gateway logs |
 | `synthetic_data/` | 100 synthetic logs, plus `ground_truth.csv`, `fire_events.csv`, `manifest.csv` |
 | `*.txt` (root) | Short test logs for `server_inference.py` (`FIRE.txt`, `NOT_FIRE.txt`, `LOW_TEMP_SMOKE.txt` …) |

@@ -1,0 +1,664 @@
+
+MAC: 7c:df:a1:e5:c6:74
+PMS: null, null, null, null, null, null
+Temperature: null
+Pressure: null
+Humidity: null
+Gas: null
+WIND: 0.00, 122.46
+
+MAC: 8c:bf:ea:87:8c:04
+PMS: 4, 8, 8, 4, 8, 8
+Temperature: 27.19
+Pressure: 100371.33
+Humidity: 59.37
+Gas: 3457831.33
+WIND: 0.00, 168.26
+
+MAC: 7c:df:a1:e8:cb:28
+PMS: 0, 1, 1, 0, 1, 1
+Temperature: 26.67
+Pressure: 100258.78
+Humidity: 59.62
+Gas: 12437703.14
+WIND: 0.00, 71.03
+
+MAC: 7c:df:a1:e5:c6:74
+PMS: 0, 0, 0, 0, 0, 0
+Temperature: 29.27
+Pressure: 100373.22
+Humidity: 54.74
+Gas: 7854828.26
+WIND: 0.00, 57.05
+
+MAC: 8c:bf:ea:87:8c:04
+PMS: 4, 7, 8, 4, 7, 8
+Temperature: 27.21
+Pressure: 100366.87
+Humidity: 59.37
+Gas: 3497867.15
+WIND: 0.00, 195.08
+
+MAC: 7c:df:a1:e8:cb:28
+PMS: 0, 0, 0, 0, 0, 0
+Temperature: 26.49
+Pressure: 100253.68
+Humidity: 61.24
+Gas: 12437703.14
+WIND: 0.00, 4.66
+
+MAC: e8:f6:0a:a7:99:48
+PMS: 0, 0, 0, 0, 0, 0
+Temperature: 27.07
+Pressure: 100244.17
+Humidity: 59.15
+Gas: 8284347.23
+WIND: 0.00, 116.31
+
+MAC: 7c:df:a1:e5:c6:74
+PMS: 0, 0, 0, 0, 0, 0
+Temperature: 28.89
+Pressure: 100369.30
+Humidity: 54.68
+Gas: 8128772.64
+WIND: 0.00, 135.74
+
+MAC: 7c:df:a1:e5:c6:74
+PMS: 0, 0, 0, 0, 0, 0
+Temperature: 28.56
+Pressure: 100373.24
+Humidity: 56.28
+Gas: 8457780.88
+WIND: 0.00, 85.63
+
+MAC: 8c:bf:ea:87:8c:04
+PMS: 3, 7, 8, 3, 7, 8
+Temperature: 27.17
+Pressure: 100376.11
+Humidity: 59.37
+Gas: 3612334.80
+WIND: 0.00, 0.00
+
+MAC: 7c:df:a1:e8:cb:28
+PMS: 0, 0, 0, 0, 0, 0
+Temperature: 26.29
+Pressure: 100269.11
+Humidity: 61.21
+Gas: 12437703.14
+WIND: 0.00, 189.10
+
+MAC: e8:f6:0a:a7:99:48
+PMS: 0, 0, 0, 0, 0, 0
+Temperature: 27.24
+Pressure: 100258.31
+Humidity: 59.18
+Gas: 5616311.40
+WIND: 0.00, 19.43
+
+MAC: 7c:df:a1:e5:c6:74
+PMS: 0, 0, 0, 0, 0, 0
+Temperature: 28.36
+Pressure: 100378.63
+Humidity: 56.25
+Gas: 8782608.70
+WIND: 0.00, 69.80
+
+MAC: 8c:bf:ea:87:8c:04
+PMS: 5, 11, 12, 5, 11, 12
+Temperature: 27.13
+Pressure: 100372.31
+Humidity: 59.36
+Gas: 3667731.63
+WIND: 0.00, 0.00
+
+MAC: 7c:df:a1:e8:cb:28
+PMS: 0, 0, 0, 0, 0, 0
+Temperature: 26.33
+Pressure: 100283.30
+Humidity: 61.22
+Gas: 12437703.14
+WIND: 0.00, 161.23
+
+MAC: 7c:df:a1:e5:c6:74
+PMS: 0, 0, 0, 0, 0, 0
+Temperature: 28.17
+Pressure: 100381.57
+Humidity: 57.88
+Gas: 9174867.52
+WIND: 0.00, 79.91
+
+MAC: 8c:bf:ea:87:8c:04
+PMS: 4, 7, 7, 4, 7, 7
+Temperature: 27.03
+Pressure: 100376.46
+Humidity: 59.35
+Gas: 3727272.73
+WIND: 0.00, 45.63
+
+MAC: 7c:df:a1:e8:cb:28
+PMS: 0, 0, 0, 0, 0, 0
+Temperature: 26.38
+Pressure: 100277.47
+Humidity: 61.22
+Gas: 12437703.14
+WIND: 0.00, 136.88
+
+MAC: e8:f6:0a:a7:99:48
+PMS: 0, 0, 0, 0, 0, 0
+Temperature: 27.36
+Pressure: 100256.22
+Humidity: 57.50
+Gas: 4840255.59
+WIND: 0.00, 0.00
+
+MAC: e8:f6:0a:a7:be:68
+PMS: 2, 5, 5, 2, 5, 5
+Temperature: 57.40
+Pressure: 100239.57
+Humidity: 14.44
+Gas: 3452229.30
+WIND: 0.00, 184.00
+
+MAC: 7c:df:a1:e5:c6:74
+PMS: 0, 0, 0, 0, 0, 0
+Temperature: 28.04
+Pressure: 100386.22
+Humidity: 57.86
+Gas: 9402637.70
+WIND: 0.00, 172.57
+
+MAC: 8c:bf:ea:87:8c:04
+PMS: 4, 9, 11, 4, 9, 11
+Temperature: 26.95
+Pressure: 100393.49
+Humidity: 59.34
+Gas: 3783783.78
+WIND: 0.00, 0.26
+
+MAC: 7c:df:a1:e8:cb:28
+PMS: 0, 0, 0, 0, 0, 0
+Temperature: 26.48
+Pressure: 100282.46
+Humidity: 61.24
+Gas: 12437703.14
+WIND: 0.00, 181.71
+
+MAC: e8:f6:0a:a7:99:48
+PMS: 0, 0, 0, 0, 0, 0
+Temperature: 27.42
+Pressure: 100267.60
+Humidity: 57.50
+Gas: 4583963.69
+WIND: 0.00, 14.95
+
+MAC: e8:f6:0a:a7:be:68
+PMS: 2, 6, 6, 2, 6, 6
+Temperature: 57.52
+Pressure: 100246.72
+Humidity: 13.09
+Gas: 3483290.49
+WIND: 0.00, 141.36
+
+MAC: 7c:df:a1:e5:c6:74
+PMS: 0, 0, 0, 0, 0, 0
+Temperature: 27.85
+Pressure: 100394.96
+Humidity: 57.84
+Gas: 9665071.77
+WIND: 0.00, 30.24
+
+MAC: 8c:bf:ea:87:8c:04
+PMS: 4, 6, 6, 4, 6, 6
+Temperature: 26.76
+Pressure: 100386.87
+Humidity: 59.31
+Gas: 3847184.99
+WIND: 0.00, 167.21
+
+MAC: 7c:df:a1:e8:cb:28
+PMS: 0, 0, 0, 0, 0, 0
+Temperature: 26.54
+Pressure: 100289.52
+Humidity: 59.60
+Gas: 12437703.14
+WIND: 0.00, 0.88
+
+MAC: e8:f6:0a:a7:99:48
+PMS: 0, 0, 0, 0, 0, 0
+Temperature: 27.45
+Pressure: 100267.55
+Humidity: 57.51
+Gas: 4388124.55
+WIND: 0.00, 178.02
+
+MAC: e8:f6:0a:a7:be:68
+PMS: 1, 4, 4, 1, 4, 4
+Temperature: 57.36
+Pressure: 100240.86
+Humidity: 13.08
+Gas: 3613333.33
+WIND: 0.00, 21.45
+
+MAC: 7c:df:a1:e5:c6:74
+PMS: 0, 0, 0, 0, 0, 0
+Temperature: 27.73
+Pressure: 100400.08
+Humidity: 57.82
+Gas: 9453978.16
+WIND: 0.00, 51.08
+
+MAC: 8c:bf:ea:87:8c:04
+PMS: 3, 6, 6, 3, 6, 6
+Temperature: 26.69
+Pressure: 100391.47
+Humidity: 59.30
+Gas: 3904761.90
+WIND: 0.00, 177.93
+
+MAC: 7c:df:a1:e8:cb:28
+PMS: 0, 0, 0, 0, 0, 0
+Temperature: 26.59
+Pressure: 100290.13
+Humidity: 59.60
+Gas: 12437703.14
+WIND: 0.00, 12.75
+
+MAC: e8:f6:0a:a7:99:48
+PMS: 0, 0, 0, 0, 0, 0
+Temperature: 27.50
+Pressure: 100274.72
+Humidity: 57.52
+Gas: 4228890.44
+WIND: 0.00, 116.31
+
+MAC: 7c:df:a1:e5:c6:74
+PMS: 0, 0, 0, 0, 0, 0
+Temperature: 27.70
+Pressure: 100400.05
+Humidity: 57.81
+Gas: 8364389.23
+WIND: 0.00, 0.00
+
+MAC: 8c:bf:ea:87:8c:04
+PMS: 3, 6, 6, 3, 6, 6
+Temperature: 26.65
+Pressure: 100398.20
+Humidity: 59.29
+Gas: 3904761.90
+WIND: 0.00, 144.62
+
+MAC: 7c:df:a1:e8:cb:28
+PMS: 0, 0, 0, 0, 0, 0
+Temperature: 26.61
+Pressure: 100299.46
+Humidity: 59.61
+Gas: 12437703.14
+WIND: 0.00, 105.93
+
+MAC: e8:f6:0a:a7:99:48
+PMS: 0, 0, 0, 0, 0, 0
+Temperature: 27.52
+Pressure: 100281.02
+Humidity: 57.52
+Gas: 3864795.92
+WIND: 0.00, 13.45
+
+MAC: e8:f6:0a:a7:be:68
+PMS: 2, 5, 5, 2, 5, 5
+Temperature: 57.17
+Pressure: 100252.65
+Humidity: 13.08
+Gas: 3339494.76
+WIND: 0.00, 60.13
+
+MAC: 7c:df:a1:e8:cb:28
+PMS: 0, 0, 0, 0, 0, 0
+Temperature: 26.68
+Pressure: 100295.67
+Humidity: 59.62
+Gas: 12437703.14
+WIND: 0.00, 24.70
+
+MAC: e8:f6:0a:a7:be:68
+PMS: 2, 6, 6, 2, 6, 6
+Temperature: 56.62
+Pressure: 100254.98
+Humidity: 14.40
+Gas: 3679565.51
+WIND: 0.00, 90.99
+
+MAC: e8:f6:0a:a7:99:48
+PMS: 0, 0, 0, 0, 0, 0
+Temperature: 27.56
+Pressure: 100278.05
+Humidity: 57.52
+Gas: 3840304.18
+WIND: 0.00, 160.97
+
+MAC: 8c:bf:ea:87:8c:04
+PMS: 2, 4, 5, 2, 4, 5
+Temperature: 26.39
+Pressure: 100403.44
+Humidity: 59.25
+Gas: 3969571.23
+WIND: 0.00, 32.97
+
+MAC: 7c:df:a1:e5:c6:74
+PMS: 0, 0, 0, 0, 0, 0
+Temperature: 27.41
+Pressure: 100406.66
+Humidity: 57.77
+Gas: 9380804.95
+WIND: 0.00, 163.08
+
+MAC: 8c:bf:ea:87:8c:04
+PMS: 4, 7, 8, 4, 7, 8
+Temperature: 26.25
+Pressure: 100399.36
+Humidity: 60.91
+Gas: 4028070.18
+WIND: 0.00, 50.55
+
+MAC: 7c:df:a1:e8:cb:28
+PMS: 0, 0, 0, 0, 0, 0
+Temperature: 26.68
+Pressure: 100299.92
+Humidity: 59.62
+Gas: 12437703.14
+WIND: 0.00, 167.82
+
+MAC: e8:f6:0a:a7:99:48
+PMS: 0, 0, 0, 0, 0, 0
+Temperature: 27.60
+Pressure: 100287.84
+Humidity: 57.53
+Gas: 3766314.48
+WIND: 0.00, 12.04
+
+MAC: e8:f6:0a:a7:be:68
+PMS: 2, 4, 4, 2, 4, 4
+Temperature: 56.38
+Pressure: 100256.18
+Humidity: 14.39
+Gas: 3779637.38
+WIND: 0.00, 107.60
+
+MAC: 7c:df:a1:e5:c6:74
+PMS: 0, 0, 0, 0, 0, 0
+Temperature: 26.32
+Pressure: 100433.69
+Humidity: 62.66
+Gas: 8535211.27
+WIND: 0.00, 170.64
+
+MAC: 7c:df:a1:e5:c6:74
+PMS: 0, 0, 0, 0, 0, 0
+Temperature: 26.25
+Pressure: 100443.58
+Humidity: 62.64
+Gas: 8535211.27
+WIND: 0.00, 177.32
+
+MAC: 7c:df:a1:e5:c6:74
+PMS: 0, 0, 0, 0, 0, 0
+Temperature: 24.34
+Pressure: 100482.00
+Humidity: 69.25
+Gas: 6569105.69
+WIND: 0.00, 147.96
+
+MAC: 7c:df:a1:e5:c6:74
+PMS: 0, 0, 0, 0, 0, 0
+Temperature: 24.03
+Pressure: 100490.32
+Humidity: 70.95
+Gas: 6224961.48
+WIND: 0.00, 179.16
+
+MAC: 7c:df:a1:e5:c6:74
+PMS: 0, 0, 0, 0, 0, 0
+Temperature: 23.75
+Pressure: 100487.52
+Humidity: 70.91
+Gas: 4790513.83
+WIND: 0.00, 134.33
+
+MAC: e8:f6:0a:a7:be:68
+PMS: 3, 8, 10, 3, 8, 10
+Temperature: 33.42
+Pressure: 100361.93
+Humidity: 41.24
+Gas: 10226415.09
+WIND: 0.00, 148.48
+
+MAC: 8c:bf:ea:87:8c:04
+PMS: 4, 11, 11, 4, 11, 11
+Temperature: 22.76
+Pressure: 100509.98
+Humidity: 74.22
+Gas: 5711442.79
+WIND: 0.00, 73.85
+
+MAC: 7c:df:a1:e8:cb:28
+PMS: 0, 0, 0, 0, 0, 0
+Temperature: 23.16
+Pressure: 100397.84
+Humidity: 67.45
+Gas: 11958333.33
+WIND: 0.00, 119.47
+
+MAC: e8:f6:0a:a7:99:48
+PMS: 0, 0, 0, 0, 0, 0
+Temperature: 23.01
+Pressure: 100383.34
+Humidity: 67.21
+Gas: 7978933.51
+WIND: 0.00, 3.60
+
+MAC: 7c:df:a1:e5:c6:74
+PMS: 0, 0, 0, 0, 0, 0
+Temperature: 22.67
+Pressure: 100572.25
+Humidity: 76.08
+Gas: 10475367.33
+WIND: 0.00, 0.00
+
+MAC: 7c:df:a1:e5:c6:74
+PMS: 0, 0, 0, 0, 0, 0
+Temperature: 22.31
+Pressure: 100555.80
+Humidity: 77.82
+Gas: 10049751.24
+WIND: 0.00, 163.96
+
+MAC: e8:f6:0a:a7:99:48
+PMS: 0, 0, 0, 0, 0, 0
+Temperature: 23.78
+Pressure: 100401.31
+Humidity: 69.10
+Gas: 10575916.23
+WIND: 0.00, 122.11
+
+MAC: 7c:df:a1:e5:c6:74
+PMS: 0, 0, 0, 0, 0, 0
+Temperature: 21.88
+Pressure: 100503.49
+Humidity: 77.75
+Gas: 8879120.88
+WIND: 0.00, 20.22
+
+MAC: 8c:bf:ea:87:8c:04
+PMS: 8, 18, 18, 8, 18, 18
+Temperature: 21.49
+Pressure: 100504.49
+Humidity: 77.60
+Gas: 5440758.29
+WIND: 0.00, 121.49
+
+MAC: 7c:df:a1:e8:cb:28
+PMS: 0, 0, 0, 0, 0, 0
+Temperature: 24.54
+Pressure: 100394.29
+Humidity: 67.67
+Gas: 3212087.30
+WIND: 0.00, 0.00
+
+MAC: 7c:df:a1:e5:c6:74
+PMS: 0, 0, 0, 0, 0, 0
+Temperature: 21.62
+Pressure: 100513.86
+Humidity: 79.52
+Gas: 7083576.86
+WIND: 0.00, 207.91
+
+MAC: 8c:bf:ea:87:8c:04
+PMS: 8, 19, 19, 8, 19, 19
+Temperature: 21.16
+Pressure: 100517.92
+Humidity: 79.36
+Gas: 5048372.91
+WIND: 0.00, 4.92
+
+MAC: 7c:df:a1:e5:c6:74
+PMS: 0, 0, 0, 0, 0, 0
+Temperature: 21.62
+Pressure: 100513.75
+Humidity: 79.52
+Gas: 6965517.24
+WIND: 0.00, 14.42
+
+MAC: e8:f6:0a:a7:be:68
+PMS: 9, 21, 21, 9, 21, 21
+Temperature: 30.67
+Pressure: 100394.68
+Humidity: 45.57
+Gas: 3712328.77
+WIND: 0.00, 48.97
+
+MAC: 7c:df:a1:e5:c6:74
+PMS: 0, 0, 0, 0, 0, 0
+Temperature: 21.36
+Pressure: 100531.49
+Humidity: 81.31
+Gas: 6498659.52
+WIND: 0.00, 142.51
+
+MAC: 7c:df:a1:e5:c6:74
+PMS: 0, 0, 0, 0, 0, 0
+Temperature: 21.32
+Pressure: 100532.55
+Humidity: 81.30
+Gas: 6436537.44
+WIND: 0.00, 0.00
+
+MAC: 7c:df:a1:e5:c6:74
+PMS: 0, 0, 0, 0, 0, 0
+Temperature: 21.31
+Pressure: 100531.35
+Humidity: 81.30
+Gas: 6276540.65
+WIND: 0.00, 48.00
+
+MAC: 7c:df:a1:e5:c6:74
+PMS: 0, 0, 0, 0, 0, 0
+Temperature: 21.33
+Pressure: 100540.85
+Humidity: 81.31
+Gas: 6221765.91
+WIND: 0.00, 103.74
+
+MAC: 7c:df:a1:e5:c6:74
+PMS: 0, 0, 0, 0, 0, 0
+Temperature: 21.16
+Pressure: 100547.38
+Humidity: 79.44
+Gas: 5658263.31
+WIND: 0.00, 14.95
+
+MAC: 7c:df:a1:e5:c6:74
+PMS: 0, 0, 0, 0, 0, 0
+Temperature: 21.12
+Pressure: 100550.94
+Humidity: 81.27
+Gas: 5554537.12
+WIND: 0.00, 69.98
+
+MAC: 8c:bf:ea:87:8c:04
+PMS: 16, 28, 30, 16, 28, 30
+Temperature: 20.46
+Pressure: 100555.50
+Humidity: 81.06
+Gas: 4322289.16
+WIND: 0.00, 127.03
+
+MAC: 7c:df:a1:e5:c6:74
+PMS: 0, 0, 0, 0, 0, 0
+Temperature: 21.09
+Pressure: 100580.67
+Humidity: 83.11
+Gas: 5474254.74
+WIND: 0.00, 0.00
+
+MAC: 7c:df:a1:e5:c6:74
+PMS: 0, 0, 0, 0, 0, 0
+Temperature: 21.34
+Pressure: 100630.37
+Humidity: 83.16
+Gas: 6696132.60
+WIND: 0.00, 21.01
+
+MAC: 7c:df:a1:e5:c6:74
+PMS: 0, 0, 0, 0, 0, 0
+Temperature: 21.24
+Pressure: 100629.20
+Humidity: 83.14
+Gas: 7050610.82
+WIND: 0.00, 173.80
+
+MAC: 7c:df:a1:e5:c6:74
+PMS: 0, 0, 0, 0, 0, 0
+Temperature: 21.36
+Pressure: 100638.23
+Humidity: 83.16
+Gas: 7345454.55
+WIND: 0.00, 2.29
+
+MAC: e8:f6:0a:a7:99:48
+PMS: 0, 2, 3, 0, 2, 3
+Temperature: 23.09
+Pressure: 100496.56
+Humidity: 65.46
+Gas: 3581560.28
+WIND: 0.00, 162.55
+
+MAC: 7c:df:a1:e5:c6:74
+PMS: 0, 0, 0, 0, 0, 0
+Temperature: 21.28
+Pressure: 100627.59
+Humidity: 83.15
+Gas: 7509293.68
+WIND: 0.00, 155.96
+
+MAC: 7c:df:a1:e5:c6:74
+PMS: 0, 0, 0, 0, 0, 0
+Temperature: 21.53
+Pressure: 100635.31
+Humidity: 83.19
+Gas: 7301204.82
+WIND: 0.00, 86.77
+
+MAC: 7c:df:a1:e5:c6:74
+PMS: 0, 0, 0, 0, 0, 0
+Temperature: 21.64
+Pressure: 100634.40
+Humidity: 83.21
+Gas: 7046511.63
+WIND: 0.00, 134.33
+
+MAC: 7c:df:a1:e5:c6:74
+PMS: 0, 0, 0, 0, 0, 0
+Temperature: 22.42
+Pressure: 100633.48
+Humidity: 81.50
+Gas: 6925714.29
+WIND: 0.00, 47.74

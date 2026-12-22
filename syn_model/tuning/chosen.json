@@ -1,0 +1,15 @@
+{
+  "cnn_config": "C0_original_arch",
+  "cnn_cfg": {
+    "filters": [
+      16,
+      32
+    ],
+    "dense": 32
+  },
+  "cnn_seed": 42,
+  "cnn_threshold": 0.4105471670627594,
+  "dt_max_depth": 10,
+  "dt_min_leaf": 50,
+  "dt_threshold": 0.5693908870106172
+}

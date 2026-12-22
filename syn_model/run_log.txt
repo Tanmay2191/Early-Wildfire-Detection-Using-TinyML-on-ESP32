@@ -1,0 +1,70 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797226256.334798   28692 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797226259.282237   28692 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Loaded 0 real and 100 synthetic files: 254,204 readings from 602 nodes
+Cleaning: 118 out-of-range values, 56 corrupted and 76 PM2.5>PM10 PM readings blanked, 925 capped at 1000
+614 sessions; length min/median/max = 24/409/572
+Synthetic: 22,688 of 254,204 readings fire (ground truth), 36,746 unknown
+16 features: ['Temperature_avg', 'Humidity_avg', 'Pressure_avg', 'Gas_log_avg', 'PM2_5_avg', 'PM10_avg', 'Temperature_roc', 'Humidity_roc', 'Pressure_roc', 'Gas_log_roc', 'PM2_5_roc', 'PM10_roc', 'Temp_rise', 'PM_fine_ratio', 'PM25_rel', 'Gas_drop']
+train: 71,390 windows, 9,771 fire (13.7%)  |  real 0 (0 fire), synthetic 71,390 (9771 fire)
+val  : 19,353 windows, 2,233 fire (11.5%)  |  real 0 (0 fire), synthetic 19,353 (2233 fire)
+test : 14,389 windows, 1,290 fire (9.0%)  |  real 0 (0 fire), synthetic 14,389 (1290 fire)
+Saved c:\Users\tanmay2191\Documents\EWD_TinyML_server\syn_model\preprocessed\model_input_train.csv: 71,390 windows
+Saved c:\Users\tanmay2191\Documents\EWD_TinyML_server\syn_model\preprocessed\model_input_val.csv: 19,353 windows
+Saved c:\Users\tanmay2191\Documents\EWD_TinyML_server\syn_model\preprocessed\model_input_test.csv: 14,389 windows
+Preprocessing done in 238 s
+
+WARNING:tensorflow:TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+1-D CNN: 53 epochs, trained in 659 s
+
+TEST (14,389 windows, 1,290 fire; threshold = best F2 on val)
+                     threshold  accuracy  balanced_acc  precision  recall  specificity     f1     f2    mcc  roc_auc  pr_auc
+model                                                                                                                       
+Logistic Regression      0.342     0.889         0.892      0.440   0.896        0.888  0.590  0.742  0.580    0.945   0.741
+Decision Tree            0.600     0.954         0.926      0.688   0.891        0.960  0.777  0.842  0.759    0.957   0.858
+1-D CNN                  0.342     0.925         0.908      0.549   0.888        0.928  0.679  0.791  0.662    0.954   0.861
+
+PR-AUC per split:
+split                train    val   test
+model                                   
+1-D CNN              0.949  0.920  0.861
+Decision Tree        0.925  0.868  0.858
+Logistic Regression  0.861  0.877  0.741
+
+Logistic Regression: 14,389 windows, 1,290 fire
+                   pred: no fire    pred: FIRE
+actual: no fire           11,629         1,470
+actual: FIRE                 134         1,156
+
+Decision Tree: 14,389 windows, 1,290 fire
+                   pred: no fire    pred: FIRE
+actual: no fire           12,578           521
+actual: FIRE                 140         1,150
+
+1-D CNN: 14,389 windows, 1,290 fire
+                   pred: no fire    pred: FIRE
+actual: no fire           12,158           941
+actual: FIRE                 144         1,146
+
+Test by scenario (fire scenarios: recall | others: false-alarm rate):
+                        windows  fire_windows  Logistic Regression  Decision Tree  1-D CNN
+scenario                                                                                  
+smouldering                 321           321                 0.93           0.97     0.94
+distant_wildfire_smoke      317           317                 1.00           0.90     0.94
+intermittent_plume          211           211                 0.73           0.80     0.81
+nearby_fire                 207           207                 0.93           0.91     0.90
+fast_grass_fire             183           183                 0.83           0.85     0.79
+small_fire_between           51            51                 0.86           0.88     0.84
+dead_pm_sensor              307             0                 0.00           0.02     0.00
+cold_front                   75             0                 0.00           0.05     0.00
+idling_vehicle               38             0                 0.97           1.00     0.92
+highway_trucks              884             0                 0.19           0.09     0.12
+fog                         721             0                 0.74           0.05     0.25
+dust_storm                  627             0                 0.66           0.38     0.65
+rain                        224             0                 0.01           0.02     0.00
+normal                     8769             0                 0.02           0.01     0.01
+stuck_pm_sensor             222             0                 0.36           0.05     0.32
+sun_heating                1232             0                 0.04           0.04     0.06
+
+Saved to c:\Users\tanmay2191\Documents\EWD_TinyML_server\syn_model (total 916 s)

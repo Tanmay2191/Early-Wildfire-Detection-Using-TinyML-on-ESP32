@@ -1,0 +1,91 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797223196.483465   19288 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797223204.092844   19288 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Preprocessing (same as train_syn_models.py) ...
+Loaded 100 synthetic files, 254,204 readings, 602 node MACs
+Cleaning: 118 out-of-range values, 56 corrupted PM and 76 PM2.5>PM10 readings blanked
+Sessions: 614, length min/median/max = 24/409/572
+Labels: 22,688 fire / 194,770 no-fire readings, 36,746 unknown (warm-up or no PM)
+  train: 71,390 windows, 9,771 fire (13.7%)
+  val  : 19,353 windows, 2,233 fire (11.5%)
+  test : 14,389 windows, 1,290 fire (9.0%)
+
+=== Decision tree grid search (selected on val F2) ===
+ max_depth  min_leaf  val_f2    thr
+        10        50  0.8462 0.5694
+         6       100  0.8461 0.4429
+        12        50  0.8450 0.5694
+         8        20  0.8447 0.6002
+         8        50  0.8446 0.5694
+        16        50  0.8402 0.5694
+        12        20  0.8379 0.6035
+         6        20  0.8375 0.6090
+Chosen tree: depth 10, min_leaf 50 (val F2 0.8462); original was depth 8, min_leaf 20
+
+=== CNN search, seed 42 (selected on val F2) ===
+WARNING:tensorflow:TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+  C0_original_arch     val F2 0.8703  val PR-AUC 0.9307   3,441 params   75 ep  173 s
+  C1_wider             val F2 0.8394  val PR-AUC 0.9136  12,001 params   30 ep  106 s
+  C2_wider_bn          val F2 0.8121  val PR-AUC 0.8833  12,385 params   17 ep  76 s
+  C3_global_pool       val F2 0.8763  val PR-AUC 0.9382  29,089 params   20 ep  119 s
+  C4_last_step_skip    val F2 0.8677  val PR-AUC 0.9248  13,025 params   25 ep  95 s
+  C5_skip_bn_l2        val F2 0.8274  val PR-AUC 0.8913  13,409 params   17 ep  77 s
+  C6_dilated_skip      val F2 0.8454  val PR-AUC 0.9225  20,737 params   20 ep  140 s
+  C7_skip_no_cw        val F2 0.8513  val PR-AUC 0.9172  13,025 params   80 ep  176 s
+
+=== Top 2 configs, 3 seeds each ===
+  C3_global_pool       seed  42  val F2 0.8763  val PR-AUC 0.9382
+  C3_global_pool       seed   7  val F2 0.8294  val PR-AUC 0.9049
+  C3_global_pool       seed 123  val F2 0.8412  val PR-AUC 0.9180
+  C0_original_arch     seed  42  val F2 0.8703  val PR-AUC 0.9307
+  C0_original_arch     seed   7  val F2 0.8264  val PR-AUC 0.9079
+  C0_original_arch     seed 123  val F2 0.8506  val PR-AUC 0.9187
+                  val_f2         val_pr_auc        
+                    mean     std       mean     std
+config                                             
+C0_original_arch  0.8491  0.0220     0.9191  0.0114
+C3_global_pool    0.8490  0.0244     0.9204  0.0168
+Chosen CNN: C0_original_arch (best mean val F2), deployed seed 42 (best val F2 of its 3 seeds)
+
+=== TEST (14,389 windows, 1,290 fire) ===
+                       threshold  accuracy  balanced_acc  precision  recall  specificity     f1     f2    mcc  roc_auc  pr_auc    TP   FP   FN     TN
+model                                                                                                                                                
+Decision Tree (tuned)      0.569     0.947         0.929      0.647   0.906        0.951  0.755  0.839  0.739    0.955   0.868  1169  638  121  12461
+1-D CNN (original)         0.342     0.925         0.908      0.549   0.888        0.928  0.679  0.791  0.662    0.954   0.861  1146  941  144  12158
+1-D CNN (tuned)            0.411     0.925         0.905      0.550   0.881        0.929  0.677  0.787  0.660    0.960   0.865  1137  931  153  12168
+
+Tuned CNN (C0_original_arch) on test, all 3 seeds:
+          precision  recall     f1     f2    mcc  pr_auc   FP   FN
+model                                                             
+seed 42       0.550   0.881  0.677  0.787  0.660   0.865  931  153
+seed 7        0.566   0.897  0.694  0.803  0.678   0.882  888  133
+seed 123      0.571   0.894  0.697  0.803  0.681   0.884  865  137
+mean: {'precision': 0.562, 'recall': 0.891, 'f1': 0.689, 'f2': 0.798, 'mcc': 0.673, 'pr_auc': 0.877, 'FP': 894.667, 'FN': 141.0}
+
+Confusion matrices (test):
+  Decision Tree (tuned)    TN 12,461  FP   638  |  FN  121  TP 1,169
+  1-D CNN (original)       TN 12,158  FP   941  |  FN  144  TP 1,146
+  1-D CNN (tuned)          TN 12,168  FP   931  |  FN  153  TP 1,137
+
+Test by scenario (fire: recall | others: false-alarm rate):
+                        windows  fire_windows  Decision Tree (tuned)  1-D CNN (original)  1-D CNN (tuned)
+scenario                                                                                                 
+smouldering                 321           321                   0.96                0.94             0.92
+distant_wildfire_smoke      317           317                   0.95                0.94             0.93
+intermittent_plume          211           211                   0.77                0.81             0.82
+nearby_fire                 207           207                   0.92                0.90             0.89
+fast_grass_fire             183           183                   0.87                0.79             0.80
+small_fire_between           51            51                   0.94                0.84             0.80
+dead_pm_sensor              307             0                   0.06                0.00             0.00
+cold_front                   75             0                   0.03                0.00             0.00
+idling_vehicle               38             0                   0.97                0.92             0.92
+highway_trucks              884             0                   0.16                0.12             0.13
+fog                         721             0                   0.09                0.25             0.16
+dust_storm                  627             0                   0.31                0.65             0.63
+rain                        224             0                   0.04                0.00             0.13
+normal                     8769             0                   0.01                0.01             0.01
+stuck_pm_sensor             222             0                   0.10                0.32             0.57
+sun_heating                1232             0                   0.07                0.06             0.05
+
+Saved to C:\Users\tanmay2191\Documents\EWD_TinyML_server\syn_model\tuning  (total 1941 s)
